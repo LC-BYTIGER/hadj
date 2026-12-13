@@ -1,0 +1,28 @@
+.menu{
+background-color: #ffff !important;
+}
+.verset{
+    height: 20vh;
+    background: black;
+}
+.banner{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('/image/hadj.webp') center center no-repeat;
+    height: 80vh;
+    background-size: cover;
+}p{
+    color: #000;
+}h2{
+    color: aliceblue;
+}.divimg{
+    width: 100%;
+    height: auto;
+}
+/* c'est l'image de la class à propros */
+.aproposimg{
+    border-radius: 20px;
+}
+.carte-audio {
+    max-width: 400px;
+    background: linear-gradient(to right, #267871, #136a8a);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
