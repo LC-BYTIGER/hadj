@@ -1,28 +1,63 @@
-.menu{
-background-color: #ffff !important;
+.menu {
+    background-color: #ffff !important;
 }
-.verset{
+
+.verset {
     height: 20vh;
     background: black;
 }
-.banner{
-    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../image/hadj.webp') center center no-repeat;
+
+.banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../image/hadj.webp') center center no-repeat;
     height: 80vh;
     background-size: cover;
-}p{
+}
+
+p {
     color: #000;
-}h2{
+}
+
+h2 {
     color: aliceblue;
-}.divimg{
+}
+
+.divimg {
     width: 100%;
     height: auto;
 }
+
 /* c'est l'image de la class à propros */
-.aproposimg{
+.aproposimg {
     border-radius: 20px;
 }
+
+.demarche {
+    background: linear-gradient(to right, #267871, #136a8a);
+    margin-bottom: 20px !important;
+}
+
 .carte-audio {
     max-width: 400px;
     background: linear-gradient(to right, #267871, #136a8a);
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.etape {
+    font-size: 4rem;
+    text-transform: uppercase;
+}.section-activity{
+    background: aliceblue;
+
+}
+
+.activity {
+    width: 100%;
+    text-align: center; /* Centre l'image si elle devient moins large que l'écran */
+}
+
+.activity img {
+    width: auto; /* Laisse la largeur s'ajuster proportionnellement */
+    max-width: 100%; /* Empêche de dépasser sur mobile */
+    max-height: 450px; /* Remplacez par la hauteur maximale souhaitée */
+    height: auto;
 }
